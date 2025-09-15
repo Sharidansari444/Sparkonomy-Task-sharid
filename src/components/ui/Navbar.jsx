@@ -21,7 +21,7 @@ const Navbar = ({
             onClick={onBackClick}
             className="px-6 gap-1.5 fixed z-50 "
           >
-            <span className=" absolute  left-1 top-[-1px] text-[45px] text-black font-sf-pro text-base" >‹</span>
+            <span className=" absolute  left-1 top-[-1px] text-black font-sf-pro text-base" style={{ fontSize:"48px"}}>‹</span>
             <span className="text-black font-sf-pro text-base">Back</span>
           </Button>
         )}
